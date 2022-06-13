@@ -8,6 +8,8 @@
       - [Bündnis](#bündnis)
       - [Streetwar](#streetwar)
       - [Hausverbot](#hausverbot)
+   - [Sonstiges](#sonstiges)
+      - [ATM Info](#atm-info)
 
 # Einstellungen und Config
 ## Nametags
@@ -53,4 +55,10 @@
 ### Hausverbot
 **Standard**: Aktiviert<br>
 **Beschreibung**: Wenn diese Option aktiviert ist, wird vor Spielern "[HV]" angezeigt, wenn deren Name auf [fuzzlemann.de](https://fuzzlemann.de/commons/houseBans) als Hausverbot aufgeführt ist.<br>
+**Erweiterte Einstellungen**: -<br>
+
+## Sonstiges
+### ATM Info
+**Standard**: Aktiviert<br>
+**Beschreibung**: Bei Rechtsklick eines ATMs wird automatisch `/atminfo` ausgeführt und der verfügbare Betrag des ATMs wird angezeigt.<br>
 **Erweiterte Einstellungen**: -<br>
