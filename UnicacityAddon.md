@@ -10,6 +10,8 @@
       - [Hausverbot](#hausverbot)
    - [Sonstiges](#sonstiges)
       - [ATM Info](#atm-info)
+3. [Module](#module)
+   - [Bomben-Timer](#bomben-timer)
 
 # Einstellungen und Config
 ## Nametags
@@ -62,3 +64,10 @@
 **Standard**: Aktiviert<br>
 **Beschreibung**: Bei Rechtsklick eines ATMs wird automatisch `/atminfo` ausgeführt und der verfügbare Betrag des ATMs wird angezeigt.<br>
 **Erweiterte Einstellungen**: -<br>
+
+# Module
+Module sind bei Labymod die kleinen Anzeigen, die zum Beispiel die FPS, Koordinaten oder das Datum anzeigen. Das Addon erstellt eine eigene Modul-Kategorie mit weiteren Modulen.<br>
+![image](https://user-images.githubusercontent.com/97811064/173527848-76bb0bc7-32a1-4859-92ba-ab03051c8cf6.png)
+
+## Bomben-Timer
+Wenn das Modul aktiviert ist, erscheint ein Timer, wenn eine Bombe gelegt wird. Ab Minute 13 wird dieser rot, da ab dann die Bombe explodieren könnte. Die Farbe, das Aussehen und der Ort sind beliebig anpassbar.<br>
