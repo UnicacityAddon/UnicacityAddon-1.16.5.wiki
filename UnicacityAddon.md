@@ -12,6 +12,7 @@
       - [ATM Info](#atm-info)
 3. [Module](#module)
    - [Bomben-Timer](#bomben-timer)
+   - [Auto-Info](#auto-info)
 
 # Einstellungen und Config
 ## Nametags
