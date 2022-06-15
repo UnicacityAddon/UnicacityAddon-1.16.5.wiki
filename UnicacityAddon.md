@@ -71,3 +71,6 @@ Module sind bei Labymod die kleinen Anzeigen, die zum Beispiel die FPS, Koordina
 
 ## Bomben-Timer
 Wenn das Modul aktiviert ist, erscheint ein Timer, wenn eine Bombe gelegt wird. Ab Minute 13 wird dieser rot, da ab dann die Bombe explodieren könnte. Die Farbe, das Aussehen und der Ort sind beliebig anpassbar.<br>
+![Bombe_00_14](https://user-images.githubusercontent.com/97811064/173867301-d6aca5c5-30ce-455d-bf1d-92d192f4eaad.png)
+![Bombe_13_03](https://user-images.githubusercontent.com/97811064/173867333-5015fb99-16ab-49ee-8f6a-be12b3211f9c.png)
+
